@@ -1,0 +1,9 @@
+services:
+  frontend:
+    build:
+     context: .
+     dockerfile: dockerfile
+    container_name: tour-frontend
+    ports:
+      - "4000:3000"
+     
