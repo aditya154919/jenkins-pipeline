@@ -3,7 +3,7 @@ function Tours({tours,removeTour}){
     return(
         <div className="container">
             <div>
-                <h2 className="title">Plane With Love</h2>
+                <h2 className="title">Plane With Love and with Aditya</h2>
             </div>
             <div className="cards">
             {
